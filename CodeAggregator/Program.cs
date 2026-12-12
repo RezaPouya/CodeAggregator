@@ -28,6 +28,7 @@ namespace CodeAggregator
             var excludedDirectories = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
             {
                 "data-transfer",
+                "data_transfer",
                 "data\\seed",
                 "seed",
 
@@ -72,6 +73,7 @@ namespace CodeAggregator
                 // Migration
                 "Migration",
                 "Migrations",
+
                 "commands_migrations",
                 "Data\\Migrations",
                 
